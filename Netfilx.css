@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    
+}
+body{
+    display: flex;
+    justify-content: center;
+}
+.main{
+    background-color: black;
+    width: 1060px;
+    height: 630px; 
+}
+/* side bar */
+.aside{
+    padding: 20px;
+    display: flex;
+}
+.side{
+    margin: 8px 0 0 8px;
+    padding: 5px 0 0 0;
+}
+.side1,.side2,.side3,.side5,.side6,.side4{
+     margin: 8px 0 0 8px;
+     padding: 5px 0 0 0;
+     color: white;
+}
+/* side bar end  */
+/* pic tamil */
+.tamil{
+    display: flex;
+    gap: 20px;
+   margin-left: 90px;
+   margin-top: -13px;       
+}
+/* tamil end  */
+/* hollywood  */
+.holly{
+    color: white;
+    margin: 15px 0 0 90px;
+}
+.hollywood{
+    display: flex;
+    gap: 20px;
+   margin: 5px 0 0px 90px;
+   width: 90px;
+   height: 100px;    
+}
+/* end  */  
+/* hindi  */
+.hin{
+    color: white;
+     margin: 0px 0 0px 90px; 
+     margin-top: -10px;
+}
+.hindi{
+   display: flex;
+   gap: 20px;
+   margin: 5px 0 0 90px;
+   width: 90px;
+   height: 100px;
+}
+/* end  */
+
+
+
+
+
